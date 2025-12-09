@@ -12,8 +12,8 @@ function App() {
   return (
     
     <div className="App">
-      <Btn num ={num}/>
-      <Num setNum={setNum} num = {num}/>
+      <Num  numState={num}/>
+      <Btn setNum={setNum} num={num}/>
       <input value={num1} onChange={e => setNum2(+e.target.value)} placeholder="0" />
       <input value={num2} onChange={e => setNum3(+e.target.value)} placeholder="0" />
       <button onClick={()=> setRavno(num1 +num2)}>+</button>

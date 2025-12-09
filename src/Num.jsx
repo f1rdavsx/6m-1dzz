@@ -1,10 +1,10 @@
 
 
 
-export default function Num({num}) {
+export default function Num({numState}) {
   return (
     <div>
-         <h1>{num}</h1>
+         <h1>{numState}</h1>
 
     </div>
   )
